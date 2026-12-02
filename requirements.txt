@@ -45,7 +45,7 @@ matplotlib>=3.3.4,<=3.10.1
 requests>=2.24.0,<=2.32.3
 grpcio>=1.85.3  # Required for voltha-protos 5.7+ with protos 7.x+
 grpcio-tools>=1.85.3  # Required for voltha-protos 5.7+ with protos 7.x+
-grpc-robot>=2.11.4
+grpc-robot>=2.11.5
 kafka-robot>=2.3.2
 voltha-protos>=5.7.0
 protobuf>=7.35.1,<8.0
