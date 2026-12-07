@@ -449,6 +449,10 @@ Test ONU Reboot
 
         Reboot Device    ${onu_device_id}
         Sleep    10s
+        Wait Until Keyword Succeeds    360s    5s
+        ...    Validate Device    ENABLED    ACTIVE    REACHABLE    ${src['onu']}
+        Wait Until Keyword Succeeds    ${timeout}    2s
+        ...    Verify UNI Port Is Enabled    ${src['onu']}    ${src['uni_id']}
 
         ${onu_port}=    Wait Until Keyword Succeeds    ${timeout}    2s
         ...    Get ONU Port in VGC    ${src['onu']}    ${of_id}    ${src['uni_id']}
